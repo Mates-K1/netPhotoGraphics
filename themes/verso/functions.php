@@ -120,6 +120,8 @@ function verso_icon($name, $size = 18) {
         'lock' => '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
         'arrow' => '<path d="M5 12h14M13 6l6 6-6 6"/>',
         'up' => '<path d="M6 15l6-6 6 6"/>',
+        'menu' => '<path d="M4 7h16M4 12h16M4 17h16"/>',
+        'close' => '<path d="M6 6l12 12M18 6L6 18"/>',
     );
     if (!isset($paths[$name])) {
         return '';

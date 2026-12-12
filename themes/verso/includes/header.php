@@ -95,7 +95,11 @@ $_verso_is_news = ($_gallery_page == 'news.php' || ($_gallery_page == 'index.php
             <div class="site-header__inner">
                 <a class="site-logo" href="<?php echo html_encode(getGalleryIndexURL()); ?>"><?php echo html_encode(verso_siteName()); ?></a>
 
-                <nav class="site-nav" aria-label="<?php echo html_encode(gettext('Menu')); ?>">
+                <?php // on a phone the menu opens from this button: the HTML popover attribute, no script is needed ?>
+                <button class="nav-toggle" type="button" popovertarget="site-nav"><?php echo verso_icon('menu', 20); ?><span><?php echo gettext('Menu'); ?></span></button>
+
+                <nav class="site-nav" id="site-nav" popover aria-label="<?php echo html_encode(gettext('Menu')); ?>">
+                    <button class="nav-close" type="button" popovertarget="site-nav" popovertargetaction="hide" aria-label="<?php echo html_encode(gettext('Close')); ?>"><?php echo verso_icon('close', 22); ?></button>
                     <ul>
                         <?php if ($_verso_custom_menu) { ?>
                             <?php

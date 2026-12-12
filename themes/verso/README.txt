@@ -18,9 +18,10 @@ Features
   previous/next, related articles (related_items), comments
 - gallery pages (albums, images, search, favorites, archive) in the same look
 - no JavaScript at all; light / dark colours follow the device (or are forced in the options)
-- responsive: on a phone the sidebar goes below the content
+- responsive: on a phone the sidebar goes below the content and the menu opens from a "Menu" button
+  (up to 600 px wide; the HTML popover attribute, no script. Browsers without popover just show the menu in the header)
 
 Plugins used when enabled: rss, comment_form, contact_form, scriptless-socialsharing, related_items,
 html_meta_tags (the og: tags), menu_manager (option "Use custom menu"; sub-levels open as a drop-down), favoritesHandler, daily-summary.
 
-Not included (they need JavaScript): a dark-mode button, a mobile menu button, a lightbox.
+Not included (they need JavaScript): a dark-mode button, a lightbox.
